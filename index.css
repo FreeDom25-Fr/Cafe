@@ -1,0 +1,66 @@
+*{
+    background-color: #101418;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    padding-left: 20px;
+}
+/*en-tête*/
+header{
+    margin-bottom: 30px;
+}
+header h1{
+    margin: 0px;
+    color:#F2A541;
+    font-size: 20px;
+}
+header ul{
+    display: flex;
+    float:right;
+    gap:20px;
+    margin: 0px;
+}
+header ul li{
+    list-style: none;
+}
+header li a{
+    text-decoration: none;
+}
+/*Corps*/
+h1{
+    font-size: 50px;
+}
+button{
+    background-color: #F2A541;
+    border: solid #F2A541;
+    border-radius: 5px;
+    color: #101418;
+    font-size: 12px;
+    width: 100px;
+    height: 30px;
+}
+.article{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.article div{
+    background-color: #1A2028;
+    border: solid #2C3541;
+    padding: 30px;
+    border-radius: 20px;
+}
+.article div h2{
+    background-color: #1A2028;
+    margin: 0px;
+}
+.article div p{
+    background-color: #1A2028;
+    font-size: small;
+}
+.horaire .heure{
+    display: flex;
+    justify-content: space-between;
+}
